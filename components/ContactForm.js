@@ -6,6 +6,7 @@ import { programs } from '@/data/programs'
 import { brand, site, web3formsKey } from '@/data/site'
 import { offer } from '@/data/offer'
 import HowHeardField, { heardPayload } from '@/components/HowHeard'
+import CallTimeField, { callTimePayload } from '@/components/CallTime'
 
 const field =
   'w-full rounded-2xl border border-ink/10 bg-white px-5 py-3.5 text-[0.95rem] text-ink placeholder:text-ink-400/70 transition focus:border-brand focus:outline-none focus:ring-4 focus:ring-brand/12'
@@ -41,7 +42,8 @@ export default function ContactForm() {
     setStatus('sending')
     setError('')
 
-    const payload = Object.fromEntries(new FormData(e.currentTarget).entries())
+    const formData = new FormData(e.currentTarget)
+    const payload = Object.fromEntries(formData.entries())
 
     try {
       const res = await fetch('https://api.web3forms.com/submit', {
@@ -56,6 +58,7 @@ export default function ContactForm() {
           Phone: payload.phone,
           'Program of interest': payload.program || 'Not specified',
           'Child’s age': payload.childAge || 'Not specified',
+          ...callTimePayload(formData),
           Message: payload.message || 'None',
           ...heardPayload(payload),
         }),
@@ -136,6 +139,7 @@ export default function ContactForm() {
             <span className="mb-2 block text-[0.82rem] font-bold text-ink">Child’s age</span>
             <input name="childAge" type="text" placeholder="e.g. 2 years 4 months" className={field} />
           </label>
+          <CallTimeField fieldClass={field} />
           <HowHeardField fieldClass={field} />
           <label className="block sm:col-span-2">
             <span className="mb-2 block text-[0.82rem] font-bold text-ink">Message</span>

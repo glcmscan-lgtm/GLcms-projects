@@ -250,6 +250,24 @@ export const teamGroups = [
           "At Guiding Light Christian Montessori, I look forward to helping children grow in confidence, explore their interests, and develop a lifelong love of learning. I believe every child has unique gifts and abilities, and I’m excited to help them discover and develop those gifts in a supportive and encouraging environment!",
         ],
       },
+      {
+        slug: 'ephraim-john',
+        name: 'Ephraim John',
+        shortName: 'Ephraim John',
+        role: 'Music Teacher',
+        previewRole: 'Music Teacher',
+        subtitle: null,
+        photo: '/images/team/ephraim-john.jpg',
+        photoAlt: 'Ephraim John, Music Teacher at Guiding Light Christian Montessori',
+        initials: 'EJ',
+        moreLabel: 'Read full bio',
+        intro: [
+          "Ephraim John brings his love of music and his faith in Jesus to Guiding Light Christian Montessori. He serves as one of the worship leaders at Cornerstone Chapel, where he sings and plays both acoustic and electric guitar. His academic background is in business administration and data analysis at Liberty University.",
+        ],
+        more: [
+          "In the classroom, Ephraim looks forward to helping children find joy in music as they sing, explore rhythm, and grow more confident using their voices. Outside of school, he enjoys spending time with his family and is looking forward to marrying his fiancée, Sarah.",
+        ],
+      },
     ],
   },
 ]

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Clock, Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react'
-import { brand, enrollmentUrl, site } from '@/data/site'
+import { brand, enrollmentSignUpUrl, site } from '@/data/site'
 import { programs } from '@/data/programs'
 import { offer } from '@/data/offer'
 import { uniforms } from '@/data/uniforms'
@@ -18,7 +18,7 @@ const explore = [
   { label: 'Tuition', href: '/tuition' },
   { label: 'Uniforms', href: '/uniforms' },
   { label: uniforms.merch.label, href: uniforms.storeUrl, external: true },
-  { label: 'Enrollment', href: enrollmentUrl, external: true },
+  { label: 'Enrollment', href: enrollmentSignUpUrl, external: true, rel: 'nofollow noopener noreferrer' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'Blog', href: '/blog' },
   { label: 'FAQs', href: '/faq' },
@@ -100,7 +100,7 @@ export default function Footer() {
                   <a
                     href={l.href}
                     target="_blank"
-                    rel="noreferrer"
+                    rel={l.rel || 'noreferrer'}
                     className="text-white/70 transition hover:text-white hover:pl-1"
                   >
                     {l.label}

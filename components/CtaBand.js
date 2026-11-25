@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { ArrowRight, Phone } from 'lucide-react'
-import { enrollmentUrl, site } from '@/data/site'
+import { site } from '@/data/site'
 import { offer } from '@/data/offer'
 import { Button, SunMark } from '@/components/ui'
 import Reveal from '@/components/Reveal'
@@ -39,7 +39,7 @@ export default function CtaBand({ foundingLine = false, title = defaultTitle, te
                     Book a Tour <ArrowRight className="size-4" />
                   </Button>
                   {enroll ? (
-                    <Button href={enrollmentUrl} target="_blank" rel="noreferrer" variant="ghostLight" size="lg">
+                    <Button href="/contact?topic=tuition#enquiry" variant="ghostLight" size="lg">
                       Enroll Now <ArrowRight className="size-4" />
                     </Button>
                   ) : null}

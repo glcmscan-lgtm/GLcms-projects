@@ -8,9 +8,14 @@ export const brand = {
   line2: "Christian Montessori",
 };
 
-// Enrollment happens on Brightwheel, not on this site. Used by the nav and the footer.
+// Enrollment happens on Brightwheel, not on this site. Brightwheel sign-in page; nothing links here since Nov 25, 2026
+// (Inquire and every Enroll Now button now go to the tuition enquiry form).
 export const enrollmentUrl =
   "https://schools.mybrightwheel.com/sign-in?redirect_path=forms/8c28c94e-9070-484f-9f5b-6984deceab77/self-service";
+
+// Brightwheel sign-up page, used by the footer Enrollment link.
+export const enrollmentSignUpUrl =
+  "https://schools.mybrightwheel.com/sign-up?redirect_path=forms/8c28c94e-9070-484f-9f5b-6984deceab77/self-service";
 
 // The Contact and Careers forms send through Web3Forms (account contact@glcm.net, form "GLCM Website").
 // This access key is public by design. Messages go to contact@glcm.net.
@@ -99,7 +104,7 @@ export const nav = [
       { label: uniforms.merch.label, href: uniforms.storeUrl, meta: uniforms.merch.meta, external: true },
     ],
   },
-  { label: "Inquire", href: enrollmentUrl, external: true },
+  { label: "Inquire", href: "/contact?topic=tuition#enquiry" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ];

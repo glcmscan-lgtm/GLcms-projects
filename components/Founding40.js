@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import { ArrowRight, CalendarCheck, HandCoins, Sparkles } from 'lucide-react'
-import { enrollmentUrl } from '@/data/site'
 import { offer } from '@/data/offer'
 import { Button } from '@/components/ui'
 import Reveal from '@/components/Reveal'
@@ -83,7 +82,7 @@ function Block({ home, className }) {
                 <Button href="/tour#tour-calendar" size="lg">
                   <CalendarCheck className="size-4" /> Book a Tour
                 </Button>
-                <Button href={enrollmentUrl} target="_blank" rel="noreferrer" variant="outline" size="lg">
+                <Button href="/contact?topic=tuition#enquiry" variant="outline" size="lg">
                   Enroll Now <ArrowRight className="size-4" />
                 </Button>
               </div>

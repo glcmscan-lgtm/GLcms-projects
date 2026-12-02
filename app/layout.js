@@ -69,7 +69,7 @@ const schema = {
   legalName: site.legalName,
   description: site.shortDescription,
   url: site.url,
-  telephone: site.phone,
+  telephone: '+1-703-858-7337',
   email: site.email,
   address: {
     '@type': 'PostalAddress',

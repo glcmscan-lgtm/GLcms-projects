@@ -12,7 +12,7 @@ import { offer } from '@/data/offer'
 export const metadata = {
   title: 'Contact Us',
   description:
-    'Call 800-363-9855 or send a message to book a visit at Guiding Light Christian Montessori, 42885 Orchard Oriole Dr, Ashburn, VA 20147.',
+    'Call (703) 858-7337 or send a message to book a tour at Guiding Light Christian Montessori, 42885 Orchard Oriole Dr, Ashburn, VA 20147.',
   alternates: { canonical: '/contact' },
 }
 
